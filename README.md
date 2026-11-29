@@ -1,115 +1,139 @@
+
 # Hi, I'm Abdul Muin 👋
 
-### Machine Learning & AI Engineer
+### Junior AI/ML Engineer | Generative AI · RAG · NLP · MLOps
 
-**From Data to Deployment**
+**Building practical AI systems — From Data to Deployment**
 
-I build practical machine learning systems that turn data into deployable,
-business-oriented solutions.
+I'm a Data Science undergraduate at Cakrawala University and a former Data Scientist Intern at PT Vinix Seven Aurum (VINIX7), Indonesia.
 
-My focus is not only on training models, but on building complete ML
-workflows — from data preparation and model evaluation to APIs,
-dashboards, testing, containerization, and deployment.
+I build end-to-end AI and machine learning systems, from data preparation and model evaluation to API development, automation, testing, and deployment.
 
----
-
-## 🚀 What I Build
-
-* Predictive machine learning systems
-* AI-powered applications
-* Business-oriented data solutions
-* Machine learning APIs
-* Interactive ML dashboards
-* End-to-end ML deployment workflows
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abdul-muin-b9a140310/)
+![Location](https://img.shields.io/badge/Location-Jakarta%2C%20Indonesia-0891B2?style=for-the-badge)
+![Open to Work](https://img.shields.io/badge/Open%20to-Remote%20Opportunities-16A34A?style=for-the-badge)
 
 ---
 
-## ⭐ Featured Project — RetainAI
+## 🚀 Featured Projects
 
-### Customer Churn Prediction & Retention Prioritization
+### 01 — KnowledgeOps AI
+**Generative AI · RAG · AI Agents**
 
-RetainAI is an end-to-end machine learning system designed to help
-retention teams identify customers at the highest risk of churn.
+An internal knowledge and workflow automation system combining grounded retrieval with human-approved AI agent execution.
 
-Instead of only predicting churn, the system ranks customers by risk and
-prioritizes the **top 20%** for retention outreach.
+- Source-grounded responses with citations
+- Semantic retrieval, pgvector, and reranking
+- Gemini-based structured tool calling
+- Human-in-the-loop approval gates
+- n8n workflow automation
+- FastAPI, Next.js, and Docker Compose
 
-### Business Impact
+[View Repository →](https://github.com/abdulmuinn/knowledgeops-ai)
 
-* **ROC-AUC:** 84.49%
-* **Recall@20%:** 51.60%
-* **Precision@20%:** 68.40%
-* **Lift@20%:** 2.57×
-* Champion model: **Logistic Regression**
+### 02 — SupportPilot AI
+**Natural Language Processing · Deep Learning**
 
-With only 20% of customers prioritized for outreach, the model captures
-approximately **51.6% of actual churn customers**.
+An end-to-end NLP system for automated e-commerce customer support intent classification.
 
-### Engineering
+- Fine-tuned DistilBERT model
+- 46 customer support intents
+- **99.73% held-out test Macro F1**
+- Confidence-aware human-review fallback
+- Single and batch inference APIs
+- Automated testing and containerized deployment
 
-`Python` · `Scikit-learn` · `FastAPI` · `Streamlit` · `Docker` ·
-`GitHub Actions` · `Pytest`
+[View Repository →](https://github.com/abdulmuinn/supportpilot-ai)
 
-The project includes:
+### 03 — RetainAI
+**Predictive Machine Learning · MLOps**
 
-* Reproducible ML pipeline
-* Model comparison and evaluation
-* Customer risk segmentation
-* Individual and batch prediction
-* FastAPI prediction service
-* Streamlit application
-* Automated tests
-* Docker deployment
-* CI pipeline
-* Versioned model artifact
-* Public cloud deployment
+A customer churn prediction and retention prioritization system.
 
-### 🔗 Project Links
+| Evaluation Metric | Result |
+|---|---:|
+| Test ROC-AUC | 84.49% |
+| Recall@20% | 51.60% |
+| Precision@20% | 68.40% |
+| Lift@20% | 2.57× |
 
-[**🚀 Live Demo**](https://retainai-customer-retention.streamlit.app)
- • 
-[**💻 Source Code**](https://github.com/abdulmuinn/retain-ai-customer-retention)
+- Reproducible machine learning pipeline
+- Customer risk segmentation
+- FastAPI and Streamlit integration
+- Docker, Pytest, and GitHub Actions
+
+[View Repository](https://github.com/abdulmuinn/retain-ai-customer-retention) · [Live Demo](https://retainai-customer-retention.streamlit.app)
+
+### 04 — VINIX7 Industry Placement Recommendation
+**Data Engineering · Machine Learning · Team Project**
+
+Collaborative internship capstone at PT Vinix Seven Aurum.
+
+**Role:** Data Engineer & Analyst
+
+- Processed and validated 1,392 student survey responses
+- Contributed to feature engineering and class-imbalance experiments
+- Supported LightGBM model development
+- Team evaluation: 53.89% balanced accuracy and 0.54 Macro F1
+- Certified Impact Project: 94/100
+
+[Team Repository](https://github.com/ExcaliburLord/Final-Version-Project-Kelompok-2) · [Live Demo](https://vinix7-final-project-kelompok-2.streamlit.app/)
+
+> Project metrics represent evaluation results, not measured production business outcomes.
 
 ---
 
-## 🛠 Tech Stack
+## 🛠 Technical Skills
 
-### Machine Learning & Data
-
-`Python` · `Pandas` · `NumPy` · `Scikit-learn` · `LightGBM` · `SQL`
-
-### ML Engineering
-
-`FastAPI` · `Streamlit` · `Docker` · `Pytest` · `GitHub Actions`
-
-### Development
-
-`Git` · `GitHub` · `VS Code` · `Jupyter Notebook`
+| Category | Technologies |
+|---|---|
+| Programming | Python, SQL |
+| Machine Learning | Scikit-learn, LightGBM, Optuna |
+| Deep Learning & NLP | PyTorch, Hugging Face, DistilBERT |
+| Generative AI | LLMs, RAG, Gemini, AI Agents |
+| Data Engineering | Pandas, NumPy, PySpark, PostgreSQL, pgvector |
+| Application Development | FastAPI, Streamlit, Next.js |
+| MLOps & Automation | Docker, GitHub Actions, Pytest, n8n |
+| Development Tools | Git, GitHub, VS Code, Jupyter Notebook |
 
 ---
 
-## 🎯 Current Focus
+## 🎓 Education & Experience
 
-I am developing my portfolio around production-oriented Machine Learning
-and AI Engineering projects, with emphasis on:
+**Cakrawala University**
 
-* End-to-end machine learning systems
-* Model deployment
-* ML APIs
-* MLOps fundamentals
-* Business-oriented AI solutions
+Bachelor's Degree in Data Science - In Progress  
+September 2025 – Expected September 2028  
+GPA: 3.73/4.00
+
+**PT Vinix Seven Aurum (VINIX7)**
+
+Data Scientist Intern - February–June 2026
+
+### Selected Certifications
+
+- Fullstack Data & AI Engineering - KodingData
+- Data Science Internship - VINIX7
+- Certified Impact Project - VINIX7 (94/100)
+- Machine Learning - Digital Talent Scholarship
+- Data Classification and Summarization Using IBM Granite - IBM
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm open to freelance opportunities involving Machine Learning, AI,
-data-driven applications, and model deployment.
+I'm open to remote opportunities, internships, junior engineering roles, and freelance projects in:
+
+- AI & Machine Learning Engineering
+- Generative AI and RAG Development
+- Natural Language Processing
+- AI Workflow Automation
+- Data Science and MLOps
 
 📍 Jakarta, Indonesia
 
-🔗 [GitHub](https://github.com/abdulmuinn)
+🔗 [LinkedIn](https://www.linkedin.com/in/abdul-muin-b9a140310/)
 
 ---
 
-> **Machine Learning Engineer — From Data to Deployment**
+**Building practical, reliable, and reproducible AI systems.**
